@@ -20,7 +20,46 @@ The current React, TypeScript, and Vite implementation of Calculogic. It is the 
 
 The standalone repository is the current authoritative source for the Calculogic Validator: a modular validation suite that grew from the need to make Calculogic's written conventions deterministic and inspectable. Its extraction gives the Validator independent ownership and enables reuse by consumers such as the React app.
 
+### [Calculogic MotionLab](https://github.com/HCAToolkit/calculogic-motionlab)
+
+A real-time perception and motion capture app for VTubing, built on webcam tracking with MediaPipe Holistic and designed to work alongside tools such as SlimeVR, Warudo and OBS. Alongside capture and recording, it researches anatomical and spatial reasoning: making the relationships that artists use to construct bodies and faces explicit enough to supplement tracking, contact detection and avatar retargeting.
+
+### [Calculogic Report Capture](https://github.com/HCAToolkit/calculogic-report-capture)
+
+A small standalone command-line utility that runs a command, streams its output, and saves it to a timestamped report file. It was extracted from the Validator's tooling because it has no dependency on the Validator and serves more than one consumer.
+
+## Research and Earlier Work
+
+### [Calculogic Living Document](https://github.com/HCAToolkit/Calculogic-Living-Document)
+
+Living documents for Calculogic's engine, builder interface, database, plugins and adapters, documentation and search, and the Validator. They hold evolving ideas, conceptual models and design notes, as described under AI-Assisted Development below; an idea appearing there is not necessarily an active direction or an implemented feature.
+
+### [Calculogic WordPress Plugin](https://github.com/HCAToolkit/Calculogic-Wordpress-Plugin)
+
+The earlier planning for Calculogic as a WordPress form and quiz builder plugin. It records the direction Calculogic took before the requirements outgrew WordPress and work moved to the current React implementation.
+
 Each project repository owns its implementation details, installation guidance, architecture, workflows, contracts, specifications, and detailed history. This profile provides organization-level context and routes readers to the current project documentation.
+
+## Experimental Resources for Artists and Creators
+
+Some of this research explores the relationships between artistic construction, mathematics, anatomy and spatial reasoning. It tries to make some of the intuitive reasoning artists use more explicit, inspectable and adaptable, and to see where it can supplement existing technology rather than replace it.
+
+### Anatomical construction and spatial reasoning
+
+Developed alongside MotionLab, these diagrams and interactive demonstrations explore:
+
+- anatomical proportions and head construction (facial thirds, Loomis-style side planes, proportional guides)
+- three-dimensional forms and how they appear when projected, including perspective and foreshortening
+- internal coordinate axes and the surface centerlines that curve around a form
+- anatomical boundaries and contact zones
+- translating proportions between a real body and a stylized character
+
+They inform motion capture development, but they can also be explored on their own as artistic references.
+
+- [Interactive anatomical construction research](https://github.com/HCAToolkit/calculogic-motionlab/tree/main/docs/diagrams/anatomical-construction-research): the figures display on GitHub; download `gallery.html` from that folder and open it in a browser to use the interactive versions.
+- [Anatomical spatial reasoning diagrams](https://github.com/HCAToolkit/calculogic-motionlab/tree/main/docs/diagrams/anatomical-spatial-reasoning)
+
+These resources are experimental and evolving. They are meant for exploration and learning, not as universally accurate anatomical rules.
 
 ## AI-Assisted Development
 

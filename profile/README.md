@@ -22,7 +22,11 @@ The standalone repository is the current authoritative source for the Calculogic
 
 ### [Calculogic MotionLab](https://github.com/HCAToolkit/calculogic-motionlab)
 
-A real-time perception and motion capture app for VTubing, built on webcam tracking with MediaPipe Holistic and designed to work alongside tools such as SlimeVR, Warudo and OBS. Alongside capture and recording, it researches anatomical and spatial reasoning: making the relationships that artists use to construct bodies and faces explicit enough to supplement tracking, contact detection and avatar retargeting.
+A real-time perception, motion capture, and spatial reasoning application initially developed for VTubing. It currently uses MediaPipe Holistic for webcam-based perception, with local recording, replay, hand reconstruction, and finger tracking output to Warudo.
+
+Its broader research explores how existing tracking technologies can be supplemented through anatomical construction, geometric relationships, calibrated proportions, and semantic spatial reasoning. Potential applications include motion and pose capture, physical interaction detection, avatar retargeting, and reusable artistic reference tools.
+
+The aim is to identify and synthesize complementary approaches while preserving existing solutions that already work well.
 
 ### [Calculogic Report Capture](https://github.com/HCAToolkit/calculogic-report-capture)
 
@@ -70,6 +74,10 @@ AI assists with the reasoning behind that work: discussing ideas, examining alte
 These documents bring together evolving ideas, conceptual models, and research, alongside more developed design notes and specifications. They are not exhaustive change logs. They retain ideas that remain relevant, might become useful later, or are still uncertain; ideas that have been definitively abandoned are removed rather than kept as a historical record.
 
 An idea appearing in a living document is not necessarily an active direction, an approved decision, or an implemented feature.
+
+Written explanations are also complemented by visual representations, mathematical models, and interactive demonstrations where they help make a concept more concrete. Simplifying an idea into another representation can reveal missing relationships, implicit assumptions, ambiguities, and inconsistencies that might otherwise remain unnoticed.
+
+These representations are part of the reasoning and refinement process, not merely presentation material. Where useful, they can also become reusable resources for documentation, research, education, artistic reference, and public demonstrations.
 
 To help AI agents work in line with that intent, I write instructions that describe my preferred approaches to reasoning, prioritization, and problem-solving before an agent begins work in a given document or repository. These address things like how I weigh return on investment, how I want ideas developed and assessed, and how to avoid unnecessary complexity. The aim is fidelity to my intent and approach, not a fixed sequence of commands to execute.
 

@@ -22,7 +22,7 @@ The standalone repository is the current authoritative source for the Calculogic
 
 ### [Calculogic MotionLab](https://github.com/HCAToolkit/calculogic-motionlab)
 
-A real-time perception, motion capture, and spatial reasoning application initially developed for VTubing. It currently uses MediaPipe Holistic for webcam-based perception, with local recording, replay, hand reconstruction, and finger tracking output to Warudo.
+A real-time perception, motion capture, and spatial reasoning application initially developed for VTubing. It currently uses MediaPipe Holistic for webcam-based perception, with local recording, replay, hand reconstruction, and finger tracking output to Warudo. The repository also publishes interactive artist construction laboratories and a spatial construction research gallery as static web pages; these run in the browser and need no camera or motion capture setup.
 
 Its broader research explores how existing tracking technologies can be supplemented through anatomical construction, geometric relationships, calibrated proportions, and semantic spatial reasoning. Potential applications include motion and pose capture, physical interaction detection, avatar retargeting, and reusable artistic reference tools.
 
@@ -60,7 +60,21 @@ Developed alongside MotionLab, these diagrams and interactive demonstrations exp
 
 They inform motion capture development, but they can also be explored on their own as artistic references.
 
-- [Interactive anatomical construction research](https://github.com/HCAToolkit/calculogic-motionlab/tree/main/docs/diagrams/anatomical-construction-research): the figures display on GitHub; download `gallery.html` from that folder and open it in a browser to use the interactive versions.
+### Explore online
+
+These run in the browser, with nothing to install and no camera needed.
+
+- [Calculogic MotionLab](https://hcatoolkit.github.io/calculogic-motionlab/): a directory of the laboratories and research below, with what each offers and its current development status.
+- [Artist Construction Laboratory](https://hcatoolkit.github.io/calculogic-motionlab/artist-tutorial/): a guided, step-by-step course for building and customizing a character from simple shapes, proportions, anatomical references and contours, with SVG and JSON export.
+- [Head & Facial Construction](https://hcatoolkit.github.io/calculogic-motionlab/artist-tutorial/head.html): cranial geometry, facial proportions, face shapes and adjustable features.
+- [Body & Limb Construction](https://hcatoolkit.github.io/calculogic-motionlab/artist-tutorial/body.html): whole-body proportions, skeletal references, regional masses and connecting contours, comparing naturalistic, stylized and developmental proportions.
+- [Spatial Construction Research Gallery](https://hcatoolkit.github.io/calculogic-motionlab/gallery.html): illustrated experiments on how forms occupy space, rotate, overlap and relate to one another.
+
+Drawings and character files made in the laboratories may be used freely, including in commercial work; the course's licensing terms are linked from each laboratory.
+
+Source and research documentation:
+
+- [Anatomical construction research](https://github.com/HCAToolkit/calculogic-motionlab/tree/main/docs/diagrams/anatomical-construction-research): source for the laboratories and the gallery, with the research figures
 - [Anatomical spatial reasoning diagrams](https://github.com/HCAToolkit/calculogic-motionlab/tree/main/docs/diagrams/anatomical-spatial-reasoning)
 
 These resources are experimental and evolving. They are meant for exploration and learning, not as universally accurate anatomical rules.
